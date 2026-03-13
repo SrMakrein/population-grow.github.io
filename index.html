@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Builder - Prototipo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Encabezado -->
+        <header class="game-header">
+            <h1>🏙️ City Builder</h1>
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Nivel:</span>
+                    <span class="stat-value" id="levelValue">1</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Objetivo:</span>
+                    <span class="stat-value" id="objectiveValue">25</span>
+                    <span class="stat-label"> / Población:</span>
+                    <span class="stat-value" id="populationValue">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Ciclo:</span>
+                    <span class="stat-value" id="cycleValue">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Velocidad:</span>
+                    <select id="gameSpeedSelect">
+                        <option value="1">Normal (1x)</option>
+                        <option value="2">Rápido (2x)</option>
+                        <option value="4">Muy rápido (4x)</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <!-- Área principal del juego -->
+        <div class="main-content">
+            <!-- Panel lateral arriba -->
+            <aside class="side-panel top-panel">
+                <!-- Panel de recursos -->
+                <section class="resources-panel">
+                    <h2>📦 Recursos</h2>
+                    <div class="resources-grid" id="resourcesGrid">
+                        <!-- Rellenado dinámicamente -->
+                    </div>
+                </section>
+
+                <!-- Panel de información -->
+                <section class="info-panel">
+                    <h2>ℹ️ Información</h2>
+                    <div id="infoContent">
+                        <p>Selecciona un edificio para construir.</p>
+                    </div>
+                </section>
+            </aside>
+
+            <!-- Canvas del mapa -->
+            <div class="game-area">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+        </div>
+
+        <!-- Panel de construcción - Parte inferior -->
+        <div class="bottom-panel-container">
+            <section class="buildings-panel bottom-section">
+                <h2>🏗️ Construcción</h2>
+                <div class="buildings-list" id="buildingsList">
+                    <!-- Rellenado dinámicamente -->
+                </div>
+            </section>
+
+            <!-- Controles -->
+            <section class="controls-panel bottom-section">
+                <button id="saveGameBtn" class="btn btn-primary">💾 Guardar</button>
+                <button id="loadGameBtn" class="btn btn-primary">📂 Cargar</button>
+                <button id="newGameBtn" class="btn btn-secondary">🔄 Nuevo Juego</button>
+            </section>
+        </div>
+
+        <!-- Pie de página -->
+        <footer class="game-footer">
+            <p>City Builder Prototipo | Usa click izquierdo para construir, click derecho para demoler | Scroll para mover mapa</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/buildings.js"></script>
+    <script src="js/resources.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/tiles.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
